@@ -1,0 +1,124 @@
+/* Tailwind CSS base styles with custom dark theme */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Default to dark theme */
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-dark-bg text-dark-text antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+
+  /* Light theme overrides */
+  body.light {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  /* Glassmorphism effect for panels */
+  .glass-panel {
+    @apply bg-dark-surface/40 backdrop-blur-xl border border-dark-border rounded-2xl;
+  }
+
+  .glass-panel-light {
+    @apply bg-white/80 backdrop-blur-xl border border-gray-200 rounded-2xl;
+  }
+
+  /* Neon glow button */
+  .btn-neon {
+    @apply px-6 py-3 rounded-xl font-semibold transition-all duration-300;
+    @apply bg-gradient-to-r from-neon-cyan to-neon-teal text-dark-bg;
+    @apply hover:shadow-glow-cyan hover:scale-105 active:scale-95;
+  }
+
+  /* Input fields with dark theme */
+  .input-dark {
+    @apply bg-dark-surfaceLight border border-dark-border rounded-lg px-4 py-2;
+    @apply text-dark-text placeholder-dark-textMuted;
+    @apply focus:outline-none focus:ring-2 focus:ring-neon-cyan/50 focus:border-neon-cyan;
+    @apply transition-all duration-200;
+  }
+
+  /* Jar liquid fill animation base */
+  .jar-liquid {
+    @apply transition-all duration-1000 ease-out;
+  }
+
+  /* Counter display */
+  .counter-display {
+    @apply text-2xl font-bold tabular-nums;
+    background: linear-gradient(180deg, currentColor 0%, rgba(255,255,255,0.7) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Tooltip */
+  .tooltip {
+    @apply absolute z-50 px-4 py-2 text-sm rounded-lg;
+    @apply bg-dark-surfaceLight border border-dark-border;
+    @apply shadow-xl pointer-events-none opacity-0 transition-opacity duration-200;
+  }
+
+  .tooltip.show {
+    @apply opacity-100;
+  }
+}
+
+@layer utilities {
+  /* Custom scrollbar for dark theme */
+  .scrollbar-dark::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .scrollbar-dark::-webkit-scrollbar-track {
+    @apply bg-dark-surface rounded;
+  }
+
+  .scrollbar-dark::-webkit-scrollbar-thumb {
+    @apply bg-dark-border rounded;
+  }
+
+  .scrollbar-dark::-webkit-scrollbar-thumb:hover {
+    @apply bg-dark-border/80;
+  }
+
+  /* Liquid gradient animation */
+  .liquid-gradient {
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.3) 0%,
+      rgba(255, 255, 255, 0.1) 50%,
+      transparent 100%
+    );
+  }
+
+  /* Text glow effect */
+  .text-glow {
+    text-shadow: 0 0 10px currentColor;
+  }
+}
+
+/* Framer Motion page transitions */
+.page-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms, transform 300ms;
+}
+
+/* GSAP animation compatibility */
+.gsap-animate {
+  will-change: transform, opacity;
+}

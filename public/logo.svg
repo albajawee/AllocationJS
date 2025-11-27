@@ -1,0 +1,48 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#0a0e27" stroke="#00d9ff" stroke-width="3"/>
+  
+  <!-- Pipeline -->
+  <line x1="20" y1="100" x2="80" y2="100" stroke="#00ffff" stroke-width="4" opacity="0.8"/>
+  
+  <!-- Five jars (simplified) -->
+  <!-- Operating jar -->
+  <g transform="translate(100, 50)">
+    <rect x="-10" y="0" width="20" height="30" rx="3" fill="none" stroke="#00d9ff" stroke-width="2"/>
+    <rect x="-10" y="15" width="20" height="15" rx="3" fill="#00d9ff" opacity="0.3"/>
+    <text x="0" y="45" text-anchor="middle" font-size="8" fill="#00d9ff">40%</text>
+  </g>
+  
+  <!-- Growth jar -->
+  <g transform="translate(130, 70)">
+    <rect x="-10" y="0" width="20" height="30" rx="3" fill="none" stroke="#00ff88" stroke-width="2"/>
+    <rect x="-10" y="15" width="20" height="15" rx="3" fill="#00ff88" opacity="0.3"/>
+    <text x="0" y="45" text-anchor="middle" font-size="8" fill="#00ff88">25%</text>
+  </g>
+  
+  <!-- Emergency jar -->
+  <g transform="translate(160, 90)">
+    <rect x="-10" y="0" width="20" height="30" rx="3" fill="none" stroke="#ff9500" stroke-width="2"/>
+    <rect x="-10" y="15" width="20" height="15" rx="3" fill="#ff9500" opacity="0.3"/>
+    <text x="0" y="45" text-anchor="middle" font-size="8" fill="#ff9500">15%</text>
+  </g>
+  
+  <!-- Exposure jar -->
+  <g transform="translate(130, 110)">
+    <rect x="-10" y="0" width="20" height="30" rx="3" fill="none" stroke="#b794f6" stroke-width="2"/>
+    <rect x="-10" y="10" width="20" height="20" rx="3" fill="#b794f6" opacity="0.3"/>
+    <text x="0" y="45" text-anchor="middle" font-size="8" fill="#b794f6">10%</text>
+  </g>
+  
+  <!-- Profit jar -->
+  <g transform="translate(100, 130)">
+    <rect x="-10" y="0" width="20" height="30" rx="3" fill="none" stroke="#ffd700" stroke-width="2"/>
+    <rect x="-10" y="10" width="20" height="20" rx="3" fill="#ffd700" opacity="0.3"/>
+    <text x="0" y="45" text-anchor="middle" font-size="8" fill="#ffd700">10%</text>
+  </g>
+  
+  <!-- Central text -->
+  <text x="100" y="25" text-anchor="middle" font-size="16" font-weight="bold" fill="#00ffff">
+    AllocationJS
+  </text>
+</svg>
