@@ -63,7 +63,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/allocationjs.git
+git clone https://github.com/albajawee/allocationjs.git
 cd allocationjs
 
 # Install dependencies
@@ -451,8 +451,8 @@ MIT License - see [LICENSE](LICENSE) file for details.
 ## 📞 Support
 
 - 📧 Email: support@allocationjs.com
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/allocationjs/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/allocationjs/discussions)
+- 🐛 Issues: [GitHub Issues](https://github.com/albajawee/allocationjs/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/albajawee/allocationjs/discussions)
 
 ---
 
