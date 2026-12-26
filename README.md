@@ -450,9 +450,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## 📞 Support
 
-- 📧 Email: support@allocationjs.com
 - 🐛 Issues: [GitHub Issues](https://github.com/albajawee/allocationjs/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/albajawee/allocationjs/discussions)
 
 ---
 
